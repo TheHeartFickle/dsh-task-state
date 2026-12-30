@@ -1,0 +1,13 @@
+{
+  "id": "dsh-task-state",
+  "version": "0.1.0",
+  "main": "./src/index.js",
+  "description": "DSH 插件：按当前可见的任务工具注入任务清单规则与未完成任务状态，在会话开头、上下文压缩后及中间文字回复后刷新。",
+  "engines": {
+    "dsh": ">=0.2.0-rc.1"
+  },
+  "contributes": {
+    "tools": [],
+    "skills": []
+  }
+}

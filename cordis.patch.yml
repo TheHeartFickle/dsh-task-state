@@ -1,0 +1,7 @@
+# 任务清单状态注入插件：
+#   1. 按当前 agent 可见的任务工具（timeline 或 todo_write）生成任务清单规则。
+#   2. 在会话开头与上下文压缩后注入任务清单规则，有未完成任务时附 YAML 状态。
+#   3. 只在非最终文字回复（不含 tool-call）后的下一步注入未完成任务状态；全部完成时不注入状态。
+- insert:
+    - id: task-state
+      name: '@the-heart-fickle/dsh-task-state'

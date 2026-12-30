@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Task list state",
+    "description": "Injects task-list rules and unfinished task state for the visible task tool at session start, after compaction, and after intermediate text-only replies."
+  }
+}
